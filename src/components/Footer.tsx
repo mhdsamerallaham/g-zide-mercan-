@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 const SECTION_LINKS = [
   { label: "Hakkımda", href: "/#hakkimda" },
@@ -34,9 +35,15 @@ export function Footer() {
             >
               <span
                 aria-hidden="true"
-                className="inline-grid h-7 w-7 place-items-center rounded-[7.5px] bg-bordo font-display text-[13px] text-white"
+                className="relative h-8 w-8 overflow-hidden rounded-full border border-white/20 bg-bordo shrink-0"
               >
-                GM
+                <Image
+                  src="/photos/avatar.webp"
+                  alt=""
+                  width={32}
+                  height={32}
+                  className="h-full w-full object-cover object-top"
+                />
               </span>
               <span className="font-display text-[20px] leading-none tracking-[-0.015em]">
                 Güzide Mertcan
