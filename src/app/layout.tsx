@@ -64,11 +64,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.png?v=2", type: "image/png", sizes: "192x192" },
-      { url: "/favicon.ico?v=2", sizes: "any" },
+      { url: "/favicon.png?v=3", type: "image/png", sizes: "192x192" },
+      { url: "/favicon.ico?v=3", sizes: "any" },
     ],
-    shortcut: [{ url: "/favicon.ico?v=2" }],
-    apple: [{ url: "/apple-touch-icon.png?v=2", sizes: "180x180" }],
+    shortcut: [{ url: "/favicon.ico?v=3" }],
+    apple: [{ url: "/apple-touch-icon.png?v=3", sizes: "180x180" }],
   },
 };
 
