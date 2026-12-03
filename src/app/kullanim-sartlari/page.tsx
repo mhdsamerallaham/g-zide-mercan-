@@ -33,7 +33,7 @@ export default function TermsPage() {
             <section>
               <h2 className="type-heading mb-2 text-ink">1. Kapsam</h2>
               <p>
-                Bu web sitesi (https://ALANADI.com), yazar Güzide Mertcan hakkında bilgilendirme yapmak, ilk romanı <em>Bal Kabaklı Cheesecake</em>&apos;i tanıtmak ve okur/basın iletişimini sağlamak amacıyla hazırlanmıştır.
+                Bu web sitesi (https://g-zide-mercan.vercel.app), yazar Güzide Mertcan hakkında bilgilendirme yapmak, ilk romanı <em>Bal Kabaklı Cheesecake</em>&apos;i tanıtmak ve okur/basın iletişimini sağlamak amacıyla hazırlanmıştır.
               </p>
             </section>
             <section>

@@ -41,7 +41,7 @@ export default function PrivacyPage() {
               <ul className="mt-2 list-disc space-y-1 pl-5">
                 <li>Adres: [TEBLİGAT ADRESİ — EKLENECEK]</li>
                 <li>E-posta: [KVKK / İLETİŞİM E-POSTA ADRESİ — EKLENECEK]</li>
-                <li>Web Sitesi: https://ALANADI.com</li>
+                <li>Web Sitesi: https://g-zide-mercan.vercel.app</li>
               </ul>
             </section>
 

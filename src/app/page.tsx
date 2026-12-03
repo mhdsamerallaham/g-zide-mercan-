@@ -14,9 +14,9 @@ const JSON_LD = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://ALANADI.com/#person",
+      "@id": "https://g-zide-mercan.vercel.app/#person",
       name: "Güzide Mertcan",
-      url: "https://ALANADI.com/",
+      url: "https://g-zide-mercan.vercel.app/",
       jobTitle: ["Yazar", "Şef", "Girişimci"],
       description:
         "Mutfaktan edebiyata, tadı hikâyeye çeviren yazar. İzmir doğumlu, İstanbul'da yaşıyor.",
@@ -29,9 +29,9 @@ const JSON_LD = {
     },
     {
       "@type": "Book",
-      "@id": "https://ALANADI.com/#book",
+      "@id": "https://g-zide-mercan.vercel.app/#book",
       name: "Bal Kabaklı Cheesecake",
-      author: { "@id": "https://ALANADI.com/#person" },
+      author: { "@id": "https://g-zide-mercan.vercel.app/#person" },
       publisher: { "@type": "Organization", name: "Ephesus Yayınları" },
       isbn: "9786256090903",
       inLanguage: "tr",
@@ -41,7 +41,7 @@ const JSON_LD = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://ALANADI.com/#faq",
+      "@id": "https://g-zide-mercan.vercel.app/#faq",
       mainEntity: FAQ_ITEMS.map((item) => ({
         "@type": "Question",
         name: item.q,

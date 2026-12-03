@@ -13,10 +13,10 @@
 - Konu: Yasemin için Fransa'yı anlatmak biraz da Ahmet'i anlatmak demek. Bir ucuyla Fransa'ya, bir ucuyla Kırım'a uzanan; aşkın yanında insanın memleketiyle kurduğu bağa ve küçük anlara dokunan roman.
 
 ## Sayfalar
-- Ana Sayfa: https://ALANADI.com/
-- Gizlilik Politikası & KVKK: https://ALANADI.com/gizlilik-politikasi/
-- Kullanım Şartları: https://ALANADI.com/kullanim-sartlari/
-- Çerez Politikası: https://ALANADI.com/cerez-politikasi/
+- Ana Sayfa: https://g-zide-mercan.vercel.app/
+- Gizlilik Politikası & KVKK: https://g-zide-mercan.vercel.app/gizlilik-politikasi/
+- Kullanım Şartları: https://g-zide-mercan.vercel.app/kullanim-sartlari/
+- Çerez Politikası: https://g-zide-mercan.vercel.app/cerez-politikasi/
 
 ## Resmî Sosyal Hesaplar
 - Instagram: https://www.instagram.com/guzidemertcan/

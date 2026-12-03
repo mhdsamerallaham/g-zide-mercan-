@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://ALANADI.com/sitemap.xml",
+    sitemap: "https://g-zide-mercan.vercel.app/sitemap.xml",
   };
 }

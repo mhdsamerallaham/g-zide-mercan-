@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ALANADI.com"),
+  metadataBase: new URL("https://g-zide-mercan.vercel.app"),
   title: "Güzide Mertcan — Mutfaktan edebiyata, tadı hikâyeye çeviren yazar",
   description:
     "Şef, girişimci ve ilk romanı Bal Kabaklı Cheesecake (Ephesus Yayınları) ile okurlarla buluşan Güzide Mertcan'ın resmî yazar web sitesi.",
@@ -41,10 +41,12 @@ export const metadata: Metadata = {
     title: "Güzide Mertcan — Mutfaktan edebiyata, tadı hikâyeye çeviren yazar",
     description:
       "İlk romanı Bal Kabaklı Cheesecake (Ephesus Yayınları) ile okurlarla buluşan Güzide Mertcan'ın resmî yazar web sitesi.",
-    url: "/",
+    url: "https://g-zide-mercan.vercel.app/",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "https://g-zide-mercan.vercel.app/og-image.jpg?v=2",
+        secureUrl: "https://g-zide-mercan.vercel.app/og-image.jpg?v=2",
+        type: "image/jpeg",
         width: 1200,
         height: 630,
         alt: "Güzide Mertcan — Bal Kabaklı Cheesecake resmî yazar web sitesi",
@@ -58,7 +60,7 @@ export const metadata: Metadata = {
     title: "Güzide Mertcan — Yazar & Şef",
     description:
       "Mutfaktan edebiyata, tadı hikâyeye çeviren yazar. İlk romanı Bal Kabaklı Cheesecake.",
-    images: ["/og-image.jpg"],
+    images: ["https://g-zide-mercan.vercel.app/og-image.jpg?v=2"],
   },
   icons: {
     icon: [
