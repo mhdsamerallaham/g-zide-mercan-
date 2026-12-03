@@ -5,7 +5,6 @@ import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { MILESTONES } from "@/data/profile";
-import { MOTION_EVENT, shouldRunMotion } from "@/components/MotionToggle";
 
 const GALLERY_ITEMS = [
   {
@@ -54,27 +53,12 @@ export function AboutSection() {
   const portraitRef = useRef<HTMLDivElement>(null);
   const portraitImgRef = useRef<HTMLImageElement>(null);
 
-  const [motionEnabled, setMotionEnabled] = useState(false);
-
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setMotionEnabled(shouldRunMotion());
-    sync();
-    mq.addEventListener("change", sync);
-    window.addEventListener(MOTION_EVENT, sync);
-    return () => {
-      mq.removeEventListener("change", sync);
-      window.removeEventListener(MOTION_EVENT, sync);
-    };
-  }, []);
-
   /*
     3D SAHNENİN DEVAMI: Hero'da sola yerleşen portre düzlemiyle aynı yönde (sağ kenar öne)
     açılı ve derinden gelen ikinci fotoğraf, kaydırmayla düzleşerek yerine oturur.
     Yalnızca katı dönüşüm + kadraj içi hafif parallax; yüz oranları korunur.
   */
   useEffect(() => {
-    if (!motionEnabled) return;
     gsap.registerPlugin(ScrollTrigger);
     const section = sectionRef.current;
     const portrait = portraitRef.current;
@@ -106,7 +90,7 @@ export function AboutSection() {
       );
     }, section);
     return () => ctx.revert();
-  }, [motionEnabled]);
+  }, []);
 
   return (
     <section

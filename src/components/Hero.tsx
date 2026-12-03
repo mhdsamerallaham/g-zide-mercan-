@@ -5,7 +5,6 @@ import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { MILESTONES } from "@/data/profile";
-import { MOTION_EVENT, shouldRunMotion } from "@/components/MotionToggle";
 
 /*
   SİNEMATİK TEK-ÇEKİM 3D SCROLL SAHNESİ (GÖLGELENMESİZ / 60FPS CANVAS)
@@ -36,7 +35,6 @@ export function Hero() {
   const storyRef = useRef<HTMLDivElement>(null);
   const progressRef = useRef<HTMLSpanElement>(null);
 
-  const [motionEnabled, setMotionEnabled] = useState(false);
   const [canvasReady, setCanvasReady] = useState(false);
 
   // 25 kareyi arka planda önbelleğe al ve 0. kare hazır olur olmaz canvas'a çiz
@@ -96,24 +94,6 @@ export function Hero() {
   }, []);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setMotionEnabled(shouldRunMotion());
-    sync();
-    mq.addEventListener("change", sync);
-    window.addEventListener(MOTION_EVENT, sync);
-    return () => {
-      mq.removeEventListener("change", sync);
-      window.removeEventListener(MOTION_EVENT, sync);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!motionEnabled) {
-      lastDrawnRef.current = -1;
-      drawFrame(0);
-      return;
-    }
-
     gsap.registerPlugin(ScrollTrigger);
     ScrollTrigger.config({ ignoreMobileResize: true });
 
@@ -283,7 +263,7 @@ export function Hero() {
       gsap.ticker.remove(tick);
       mm.revert();
     };
-  }, [motionEnabled]);
+  }, []);
 
   return (
     <section

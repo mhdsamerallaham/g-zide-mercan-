@@ -8,7 +8,6 @@ import { FaqSection } from "@/components/FaqSection";
 import { FAQ_ITEMS } from "@/data/faq";
 import { ContactSection } from "@/components/ContactSection";
 import { Footer } from "@/components/Footer";
-import { MotionToggle } from "@/components/MotionToggle";
 
 const JSON_LD = {
   "@context": "https://schema.org",
@@ -73,7 +72,6 @@ export default function HomePage() {
         <ContactSection />
       </main>
       <Footer />
-      <MotionToggle />
     </>
   );
 }
