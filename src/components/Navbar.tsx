@@ -35,15 +35,15 @@ export function Navbar() {
           >
             <span
               aria-hidden="true"
-              className="relative h-8 w-8 overflow-hidden rounded-full border border-white/20 bg-bordo shrink-0"
+              className="relative h-10 w-10 shrink-0"
             >
               <Image
-                src="/photos/avatar.webp"
+                src="/photos/avatar-cutout.webp"
                 alt=""
-                width={32}
-                height={32}
+                width={40}
+                height={40}
                 priority
-                className="h-full w-full object-cover object-top"
+                className="h-full w-full object-contain object-bottom"
               />
             </span>
             <span className="font-display text-[19px] leading-none tracking-[-0.015em] text-white">
