@@ -1,0 +1,91 @@
+import type { Metadata } from "next";
+import { Fraunces, Inter_Tight, JetBrains_Mono } from "next/font/google";
+import { CookieConsent } from "@/components/CookieConsent";
+import "./globals.css";
+
+// Türkçe glifler (İ, ı, ş, ğ, ç, ö, ü) için latin-ext alt kümesi ve swap zorunlu
+const fraunces = Fraunces({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400"],
+  style: ["normal", "italic"],
+  variable: "--font-fraunces",
+  display: "swap",
+});
+
+const interTight = Inter_Tight({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-inter-tight",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://ALANADI.com"),
+  title: "Güzide Mertcan — Mutfaktan edebiyata, tadı hikâyeye çeviren yazar",
+  description:
+    "Şef, girişimci ve ilk romanı Bal Kabaklı Cheesecake (Ephesus Yayınları) ile okurlarla buluşan Güzide Mertcan'ın resmî yazar web sitesi.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Güzide Mertcan",
+    title: "Güzide Mertcan — Mutfaktan edebiyata, tadı hikâyeye çeviren yazar",
+    description:
+      "İlk romanı Bal Kabaklı Cheesecake (Ephesus Yayınları) ile okurlarla buluşan Güzide Mertcan'ın resmî yazar web sitesi.",
+    url: "/",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Güzide Mertcan — Bal Kabaklı Cheesecake resmî yazar web sitesi",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@GuzideMertcan",
+    creator: "@GuzideMertcan",
+    title: "Güzide Mertcan — Yazar & Şef",
+    description:
+      "Mutfaktan edebiyata, tadı hikâyeye çeviren yazar. İlk romanı Bal Kabaklı Cheesecake.",
+    images: ["/og-image.jpg"],
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="tr"
+      className={`${fraunces.variable} ${interTight.variable} ${jetbrainsMono.variable}`}
+    >
+      <body>
+        <a href="#ana-icerik" className="skip-link">
+          Ana içeriğe geç
+        </a>
+        {children}
+        <CookieConsent />
+      </body>
+    </html>
+  );
+}
